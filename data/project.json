@@ -714,7 +714,7 @@
       "id": "dataset-ldpv-scope",
       "type": "dataset",
       "title": "What LDPV-v3 leaves out",
-      "description": "Kept with the team, not part of the set: (1) ternary mixtures measured with the original method — their curves carry no uric-acid signal although the labels contain it (0–25% of the single-analyte response); (2) the T01 standards (10 · 10 · 10 µM) recorded first on each mixture electrode, on some electrodes also last — visible as an extra layer in the explorer; (3) 13 ternary mixtures and 6 blanks measured on a second potentiostat (GalvanoPlot) on the same tubes, held in reserve because a model trained on NOVA scans gives a much larger melatonin error on them; (4) two scans removed for a missing 5-HT peak and a tube error; (5) the earlier dopamine scans and the corrupted ternary class. All of them stay visible in the measurement log.",
+      "description": "Kept with the team, not part of the set: (1) ternary mixtures measured with the original method — their curves carry no uric-acid signal although the labels contain it (0–25% of the single-analyte response); (2) the T01 standards (10 · 10 · 10 µM) recorded first on each mixture electrode, on some electrodes also last — visible as an extra layer in the explorer; (3) 13 ternary mixtures and 6 blanks measured on a second potentiostat (GalvanoPlot) on the same tubes, held in reserve because a model trained on NOVA scans gives a much larger melatonin error on them; (4) two scans removed for a missing 5-HT peak and a tube error; (5) the earlier dopamine scans and the corrupted ternary class. Items (1) and (5) stay visible in the measurement log.",
       "href": null,
       "label": null,
       "pending": "Listed in the team's dataset notes"
