@@ -2,7 +2,7 @@
   "project": {
     "name": "Peak Deconvolution",
     "description": "Voltammetric data acquisition, predictive modelling and explainable analysis.",
-    "updated": "2026-10-28",
+    "updated": "2026-12-07",
     "planVerified": "2026-10-15",
     "weeks": 15,
     "startDate": null,
@@ -37,6 +37,16 @@
           "href": "#measurements"
         },
         "next": "Ternary electrodes E6–E9 (36 mixtures + 4 PBS controls); binary mixtures 0/81; single-analyte stage: 5-HT series 3 at 20 µM and melatonin series 1 (WP1.3–1.4).",
+        "blocker": null
+      },
+      {
+        "date": "2026-12-07",
+        "achievement": "Local dataset fixed as LDPV-v3: 127 NOVA scans on 32 electrodes (53 single-analyte, 47 binary, 27 ternary with the new uric-acid method) plus 31 PBS blanks, cropped to 0.10–0.80 V, with leave-one-electrode-out and random splits. The Measurement campaign tab now opens an LDPV-v3 explorer: choose a concentration for each analyte, see raw and baseline-corrected curves, and compare curves across compositions.",
+        "evidence": {
+          "label": "LDPV-v3 explorer",
+          "href": "#measurements"
+        },
+        "next": "Peak-deconvolution experiments on LDPV-v3, compared with the per-analyte baseline regression models (WP4).",
         "blocker": null
       }
     ]
@@ -692,21 +702,39 @@
       "label": "Download Excel"
     },
     {
+      "id": "dataset-ldpv-v3",
+      "type": "dataset",
+      "title": "LDPV-v3 — local DPV dataset (current)",
+      "description": "The local dataset used for modelling, fixed on 2026-12-05. Differential pulse voltammetry on screen-printed carbon electrodes (Metrohm NOVA) with uric acid (UA), melatonin (MLT) and serotonin (5-HT) at 1–100 µM: 127 scans on 32 electrodes — 53 single-analyte, 47 binary and 27 ternary mixtures (25 of the 26 ternary compositions planned for this set) — plus 31 PBS blanks, one per electrode where available. Every scan is cropped to 0.10–0.80 V vs Ag/AgCl (127 points), which holds the main peaks of all three analytes and the second 5-HT peak. Splits: leave-one-electrode-out (32 folds) and five random splits, with inner folds for model selection. One ternary scan carries a 'suspicious' note and stays in the set.",
+      "href": "#measurements",
+      "label": "Open the LDPV-v3 explorer (Measurement campaign)",
+      "pending": "Raw files are kept by the team and not published"
+    },
+    {
+      "id": "dataset-ldpv-scope",
+      "type": "dataset",
+      "title": "What LDPV-v3 leaves out",
+      "description": "Kept with the team, not part of the set: (1) ternary mixtures measured with the original method — their curves carry no uric-acid signal although the labels contain it (0–25% of the single-analyte response); (2) the T01 standards (10 · 10 · 10 µM) recorded first on each mixture electrode, on some electrodes also last — visible as an extra layer in the explorer; (3) 13 ternary mixtures and 6 blanks measured on a second potentiostat (GalvanoPlot) on the same tubes, held in reserve because a model trained on NOVA scans gives a much larger melatonin error on them; (4) two scans removed for a missing 5-HT peak and a tube error; (5) the earlier dopamine scans and the corrupted ternary class. All of them stay visible in the measurement log.",
+      "href": null,
+      "label": null,
+      "pending": "Listed in the team's dataset notes"
+    },
+    {
+      "id": "dataset-ldpv-history",
+      "type": "dataset",
+      "title": "Local dataset versions",
+      "description": "LDPV-v1 (2026-12-01): 167 scans with the original method; its 67 ternaries carry no uric-acid signal. LDPV-v2-UA (2026-12-01): the single-analyte and binary scans of v1 plus 14 ternaries measured with the new uric-acid method (114 scans, 27 electrodes). LDPV-v3 (2026-12-04, rebuilt 2026-12-05): v2 with one ternary removed and 14 ternaries measured on 2026-12-04 (one repeats the removed composition), NOVA scans only and the 0.10–0.80 V window. Results on earlier versions are not directly comparable with LDPV-v3.",
+      "href": null,
+      "label": null,
+      "pending": "Earlier versions are kept unchanged by the team"
+    },
+    {
       "id": "dataset-acs-ml-biomarker",
       "type": "dataset",
       "title": "ACS-ML-Biomarker dataset",
       "description": "Published reference data (raw SWV files and code, MIT licence) for preprocessing, model development and evaluation in WP2 and WP3. Source article listed under Literature.",
       "href": "https://github.com/esemsc-ald24/ML-Biomarker-Sensing",
       "label": "Open source repository"
-    },
-    {
-      "id": "dataset-local",
-      "type": "dataset",
-      "title": "Local dataset",
-      "description": "DPV measurements on screen-printed carbon electrodes, recorded in WP1: dopamine, melatonin and serotonin as single analytes, binary and ternary mixtures, with PBS blanks. From 2026-10-20 uric acid replaces dopamine in the single-analyte plan and from 2026-10-27 in the mixtures; the dopamine scans stay visible. The earlier ternary scans are kept in a corrupted class; the reason is given in the Measurement campaign. Progress per stage and every recorded curve are in the Measurement campaign tab of Results & resources.",
-      "href": null,
-      "label": null,
-      "pending": "Raw files are kept by the team and not published"
     },
     {
       "id": "paper-acs-ml-biomarker",
@@ -770,6 +798,12 @@
       "date": "2026-10-28",
       "title": "Earlier ternary scans classed as corrupted",
       "summary": "The 29 earlier ternary scans are kept in a corrupted class in the Measurement campaign, stay visible and are not counted. Reason: they were measured at one third of the intended concentrations, so the concentrations in their file names are three times too high. The planned dopamine-based mixtures show this drop; the off-plan set (raw2) and the uric-acid pilot (raw3) do not, and are classed as corrupted by decision. Ternary progress is 45/81 (was 15/81).",
+      "actions": []
+    },
+    {
+      "date": "2026-12-05",
+      "title": "LDPV-v3 is the local modelling dataset",
+      "summary": "LDPV-v3 replaces LDPV-v2-UA for modelling: NOVA scans only (the GalvanoPlot ternaries are held in reserve), every scan cropped to 0.10–0.80 V, T01 standards and original-method ternaries left out. The 2026-12-04 ternaries on electrodes E6–E9 and E21 are included; one tube with a preparation error is excluded.",
       "actions": []
     }
   ],

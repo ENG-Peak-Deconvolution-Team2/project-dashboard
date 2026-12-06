@@ -1807,12 +1807,28 @@ function wireCampaign() {
   // results.html (password-protected results, default tab) loads at once; the campaign loads when its tab is first shown
   const results = byId("results-frame");
   if (results) { results.setAttribute("src", results.dataset.src); wireFrame(results); }
+  // Measurement campaign tab: LDPV-v3 explorer (default view) and the measurement log; each frame loads when first shown
   const frame = byId("campaign-frame");
-  if (!frame) return;
+  const ldpv = byId("ldpv-frame");
+  if (!frame || !ldpv) return;
+  const load = (f) => { if (!f.getAttribute("src")) f.setAttribute("src", f.dataset.src); };
+  const current = () => (document.querySelector(".campaign-view.active") || {}).dataset?.view || "ldpv";
   document.addEventListener("shown.bs.tab", (e) => {
-    if (e.target && e.target.id === "resources-tab-campaign" && !frame.getAttribute("src")) frame.setAttribute("src", frame.dataset.src);
+    if (e.target && e.target.id === "resources-tab-campaign") load(current() === "log" ? frame : ldpv);
   });
+  for (const btn of document.querySelectorAll(".campaign-view")) {
+    btn.addEventListener("click", () => {
+      for (const b of document.querySelectorAll(".campaign-view")) {
+        const on = b === btn;
+        b.classList.toggle("active", on);
+        b.setAttribute("aria-pressed", on ? "true" : "false");
+      }
+      for (const pane of document.querySelectorAll(".campaign-view-pane")) pane.hidden = pane.dataset.pane !== btn.dataset.view;
+      load(btn.dataset.view === "log" ? frame : ldpv);
+    });
+  }
   wireFrame(frame);
+  wireFrame(ldpv);
 }
 
 function wireFrame(frame) {
