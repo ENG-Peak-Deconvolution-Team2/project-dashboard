@@ -87,9 +87,10 @@ real URL before adding a link. Owner labels remain the Excel assignments:
 
 `progress` is the percent complete, shown in the status badge. The package
 header shows the mean over its tasks; a task without a value counts as 100 when
-`Complete` and 0 otherwise. The WP1 values are measured from the measurement
-campaign (planned measurements done, single-analyte PBS blanks included and series to be re-measured excluded; mixtures prepared for WP1.2); the others
-are estimates from the existing outputs. `contributors` lists the members
+`Complete` and 0 otherwise. The WP1.3–1.4 values are measured from LDPV-v3 (since 2026-12-07): scans in the set against the plan, single-analyte
+PBS blanks included, at most two scans per binary and three per ternary composition counted (61/63 + 46/54 + 27/81 = 134/198);
+WP1.2 counts mixtures prepared. The others are estimates from the existing outputs (WP4.4: per-analyte baseline regression on
+LDPV-v3 done, deconvolution experiments open). `contributors` lists the members
 working on a task; their first names appear under the owner label.
 
 ### Presentation records

@@ -137,7 +137,7 @@
             "team2": "In progress"
           },
           "progress": {
-            "team2": 44
+            "team2": 68
           },
           "contributors": [
             "Hıba Berchane",
@@ -165,7 +165,7 @@
             "team2": "In progress"
           },
           "progress": {
-            "team2": 44
+            "team2": 68
           },
           "contributors": [
             "Hıba Berchane",
@@ -357,12 +357,15 @@
           "owner": "EEE lead",
           "modelling": false,
           "status": {
-            "team2": "Planned"
+            "team2": "Complete"
           },
           "contributors": [
             "Hıba Berchane"
           ],
-          "outputs": []
+          "outputs": [],
+          "progress": {
+            "team2": 100
+          }
         },
         {
           "id": "WP4.2",
@@ -409,12 +412,15 @@
           "owner": "EEE lead",
           "modelling": true,
           "status": {
-            "team2": "Planned"
+            "team2": "In progress"
           },
           "contributors": [
             "Hasan Oruçlar"
           ],
-          "outputs": []
+          "outputs": [],
+          "progress": {
+            "team2": 40
+          }
         },
         {
           "id": "WP4.5",
