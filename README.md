@@ -183,9 +183,10 @@ height. Opened on its own, the page shows its own header.
 ### LDPV-v6 explorer
 
 `ldpv-v6.html` opens by default in Measurement campaign. The Overview, Single analyte, Binary and Ternary
-views show measurement counts for the final LDPV-v6 pool. The Data explorer filters scans by exact 5-HT,
-uric acid and melatonin concentrations and provides raw, PBS blank and ALS views. Plots open at 0.10–0.80 V
-and can show the full recorded range.
+views show measurement counts for the final LDPV-v6 pool. In the Data explorer, a query such as
+`MLT 50 HT 10` finds exact concentration matches. Preview one match, pin it, then search again to add
+curves to the same chart. Pinned curves are kept in this browser. The chart supports raw, PBS blank and
+ALS views, opens at 0.10–0.80 V and can show the full recorded range.
 
 `ENG/ldpv_v6_explorer/build.py` generates this page in the research workspace from `data/LDPV-v6/scans.csv`
 and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the measurement log's team
