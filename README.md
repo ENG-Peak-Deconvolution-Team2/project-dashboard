@@ -16,7 +16,7 @@ Members: Hıba Berchane (BME) and Hasan Oruçlar (EEE), presented with equal pro
 | Overview | #overview | Latest update, programme timeline, next presentation and selected-week tasks |
 | Project plan | #plan | Gantt schedule (open by default), work packages (status, % progress, team members) and risk/solution records |
 | Presentations | #presentations | Weeks 3, 5, 7, 10, 12 and 14 as disclosures; the next review is open |
-| Results & resources | #results | Three full-width tabs: Experiments & results, Library (planning workbook, datasets, literature; `#resources`) and Measurement campaign (`#measurements`: LDPV-v3 dataset explorer by default, measurement log as the second view) |
+| Results & resources | #results | Three full-width tabs: Experiments & results, Library (planning workbook, datasets, literature; `#resources`) and Measurement campaign (`#measurements`: LDPV-v6 dataset explorer by default, measurement log as the second view) |
 | Team | #team | Logged hours per member and work package, assigned work, threads, decisions and meetings |
 
 Below the five sections the sidebar links to the analysis website, VoltEPIC
@@ -180,16 +180,17 @@ iframe the first time the tab opens; `#measurements` opens that tab directly. Th
 and scroll targets to the dashboard with `postMessage`, so the frame has no fixed
 height. Opened on its own, the page shows its own header.
 
-### LDPV-v3 explorer
+### LDPV-v6 explorer
 
-`ldpv-v3.html` is the default view of the Measurement campaign tab (added 2026-12-07): the 127 scans of the
-local modelling dataset LDPV-v3 plus the T01 standards that are not part of it. The visitor chooses a 5-HT, uric
-acid and melatonin concentration and sees the matching curves raw and baseline-corrected (ALS on the 0.10–0.80 V
-window), and can add curves from any composition to a comparison plot (kept in the browser's local storage).
-It is generated, not edited by hand: `ENG/ldpv_v3_gezgin_2026-12-07/build.py` in the research workspace reads
-`data/LDPV-v3_splits/` and the raw T01 files and writes it here, encrypted with StatiCrypt under the same team
-password as `measurements.html` (about 0.8 MB). A switch above the frame opens the measurement log
-(`measurements.html`) instead; each frame loads the first time its view is shown.
+`ldpv-v6.html` opens by default in Measurement campaign. The Overview, Single analyte, Binary and Ternary
+views show measurement counts for the final LDPV-v6 pool. The Data explorer filters scans by exact 5-HT,
+uric acid and melatonin concentrations and provides raw, PBS blank and ALS views. Plots open at 0.10–0.80 V
+and can show the full recorded range.
+
+`ENG/ldpv_v6_explorer/build.py` generates this page in the research workspace from `data/LDPV-v6/scans.csv`
+and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the measurement log's team
+password. Each embedded view loads the first time it is opened. The historical measurement log
+(`measurements.html`) and LDPV-v3 explorer (`ldpv-v3.html`) are also available as full pages.
 
 ### Results
 
