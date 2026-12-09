@@ -186,10 +186,11 @@ height. Opened on its own, the page shows its own header.
 coverage. Single analyte shows scans by concentration, and Binary and Ternary show coverage
 matrices. Select a bar or matrix cell to open the corresponding scans in the explorer.
 
-Data explorer updates as you type queries such as `MLT 50 HT 10`. Preview scans one at a time or
-overlay the matches. Pin curves to keep them on the chart during the next search. Pins are kept in
-this browser. The chart supports raw, PBS blank and ALS views, opens at 0.10–0.80 V and can show
-the full recorded range.
+Data explorer accepts queries such as `MLT 50 HT 10` and provides sliders for recorded concentration
+levels. The left chart follows the active scan and the right chart holds pinned curves. Use Pin
+curve or Pin beside a scan to add it, and Remove in the pinned list to take it out. The two charts
+share the selected signal and potential range and can use the same current scale. Pins are kept
+in this browser.
 
 `ENG/ldpv_v6_explorer/build.py` generates this page in the research workspace from `data/LDPV-v6/scans.csv`
 and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the measurement log's team
