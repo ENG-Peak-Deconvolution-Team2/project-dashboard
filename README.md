@@ -210,8 +210,7 @@ password. Each embedded view loads the first time it is opened. The historical m
 ### Combination explorer
 
 Fix two analytes and progressively overlay recorded curves as the third changes. Choose individual
-recordings or all repeats at a level, and show, hide, remove or reorder the curves. Standard mixture
-levels and measured single-analyte levels are supported. Intermediate concentrations remain in Data explorer.
+recordings or all repeats at a level, and show, hide, remove or reorder the curves. All measured concentration levels are supported.
 
 ### Results
 
