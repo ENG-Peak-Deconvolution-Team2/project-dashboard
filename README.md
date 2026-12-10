@@ -198,6 +198,10 @@ Clear active filters beside the search or choose Search all measurements if the 
 returns no results. Same electrode lists scans in recording order. Same composition finds the
 exact concentration combination across electrodes.
 
+Select two concentrations to sweep recorded levels of the third. The linked cursor reads both
+plots at the same potential. Overlay the unsmoothed signal as a reference or use View repeats to
+show individual scans at identical potential and current scales.
+
 `ENG/ldpv_v6_explorer/build.py` generates this page in the research workspace from `data/LDPV-v6/scans.csv`
 and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the measurement log's team
 password. Each embedded view loads the first time it is opened. The historical measurement log
