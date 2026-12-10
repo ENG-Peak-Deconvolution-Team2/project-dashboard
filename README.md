@@ -207,6 +207,12 @@ and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the 
 password. Each embedded view loads the first time it is opened. The historical measurement log
 (`measurements.html`) and LDPV-v3 explorer (`ldpv-v3.html`) are also available as full pages.
 
+### Combination explorer
+
+Fix two analytes and progressively overlay recorded curves as the third changes. Choose individual
+recordings or all repeats at a level, and show, hide, remove or reorder the curves. Standard mixture
+levels and measured single-analyte levels are supported. Intermediate concentrations remain in Data explorer.
+
 ### Results
 
 `results.html` holds the project results (detection, concentration classification, regression
