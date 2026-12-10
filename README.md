@@ -194,6 +194,10 @@ in this browser.
 Smoothing is off by default. Savitzky-Golay (9 points, order 3) applies to the plotted signal.
 NOVA smoothed uses the recorded instrument channel where it exists, with Raw current selected.
 
+Clear active filters beside the search or choose Search all measurements if the current scope
+returns no results. Same electrode lists scans in recording order. Same composition finds the
+exact concentration combination across electrodes.
+
 `ENG/ldpv_v6_explorer/build.py` generates this page in the research workspace from `data/LDPV-v6/scans.csv`
 and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the measurement log's team
 password. Each embedded view loads the first time it is opened. The historical measurement log
