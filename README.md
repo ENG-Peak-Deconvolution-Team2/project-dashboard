@@ -191,6 +191,8 @@ levels. The left chart follows the active scan and the right chart holds pinned 
 curve or Pin beside a scan to add it, and Remove in the pinned list to take it out. The two charts
 share the selected signal and potential range and can use the same current scale. Pins are kept
 in this browser.
+Smoothing is off by default. Savitzky-Golay (9 points, order 3) applies to the plotted signal.
+NOVA smoothed uses the recorded instrument channel where it exists, with Raw current selected.
 
 `ENG/ldpv_v6_explorer/build.py` generates this page in the research workspace from `data/LDPV-v6/scans.csv`
 and its corresponding NOVA exports. The dashboard copy uses StatiCrypt with the measurement log's team
